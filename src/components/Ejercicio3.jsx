@@ -9,7 +9,7 @@ const ComponentState = (props) => {
   };
   return (
     //Maqueteado del componente
-    <section className="container">
+    <section className="container bg-body-secondary py-2 mt-2 rounded">
       <h2>Ejercicio 3</h2>
       <h4>
         {props.mensaje} {texto}
